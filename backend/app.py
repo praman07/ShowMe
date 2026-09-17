@@ -5,6 +5,8 @@ from flask import Flask, jsonify, request
 from flask_cors import CORS
 from analysis import analyze_dataframe
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 # Enable CORS for frontend development
 CORS(app, resources={r"/api/*": {"origins": "*"}})
